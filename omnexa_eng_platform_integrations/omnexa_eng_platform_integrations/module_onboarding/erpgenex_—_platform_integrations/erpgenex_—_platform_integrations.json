@@ -1,0 +1,32 @@
+{
+ "allow_roles": [
+  {
+   "role": "Desk User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "creation": "2026-12-05 23:16:22.808157",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "https://frappe.io/framework",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-12-06 15:30:22.215068",
+ "modified_by": "Administrator",
+ "module": "Omnexa Eng Platform Integrations",
+ "name": "ERPGENEX \u2014 Platform Integrations",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "ERPGENEX-WS-platform_integrations-01-page-epi_executive_dashboard"
+  },
+  {
+   "step": "ERPGENEX-WS-platform_integrations-home"
+  }
+ ],
+ "subtitle": "Guided setup for this workspace.",
+ "success_message": "You are ready to work in Platform Integrations.",
+ "title": "Platform Integrations"
+}
